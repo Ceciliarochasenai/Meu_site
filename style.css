@@ -1,0 +1,120 @@
+/*Decorandooo!! :)*/
+*{
+    box-sizing: border-box;
+
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFF0F5;
+    color: #8E3A59;
+}
+
+.Cabecalho {
+    background-color: #FFC0CB;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #8E3A59;
+}
+.logo {
+    font-size: 45px;
+    font-weight: bold;
+    color: #FFF0F5;
+}
+.Menu a{
+    color: #8E3A59;
+    text-decoration: none;
+    margin-left: 50px;
+    font-weight: bold;
+    transition: color 0.6s ease;
+}
+.Container{
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+.Titulo_secao{
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: #CF3476;
+}
+.Subtitulo{
+    color: #CF3476;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.Grade-filmes{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+.Card-filme{
+    background-color: #CC8899;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #CC8899;
+    display: flex;
+    flex-direction: column;
+}
+.Card-filme:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px #CC8899;
+}
+.Imagem-filme{
+    object-fit: cover;
+}
+.Conteudo-filme{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.Genero-filme{
+    font-size: 12px;
+    color: #65000B;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.Nome-filme{
+    font-size: 20px;
+    color: #65000B;
+    margin: 9px 0 10px 0;
+}
+.Sinopse{
+    font-size: 15px;
+    color: #410008;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+.sessoes-filme{
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+.Horario{
+    display: inline-block;
+    background-color: #8E3A59;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-left: 4px;
+    color: antiquewhite;
+    font-weight: bold;
+}
+.Botao{
+    display: block;
+    text-align: center;
+    background-color: #CF3476;
+    color: antiquewhite;
+    padding: 12px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.Botao:hover{
+    background-color: #7d1f48;
+}
