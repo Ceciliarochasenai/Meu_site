@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSenai - Filmes em Cartaz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="Cabecalho">    
+        <div class="Logo">🎬 CineSENAI</div>
+        <nav class="Menu">
+            <a class="Em-cartaz" href="index.html">Em Cartaz</a>
+            <a class="Em-breve" href="em_breve.html">Em Breve</a>
+            <a class="Precos" href="garantir_ingresso.html">Garantir Ingresso</a>
+            <a class="Contato" href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main class="Container">
+        <h1 class="Titulo-secao">Garanta seu Ingresso!</h1>
+
+        <div class="Area-compra">
+
+           <br><br><br><table>
+        <tr>
+            <th>FILME</th>
+            <th>SALA</th>
+            <th>CLASSIFICAÇÃO</th>
+            <th>PREÇO</th>
+            <TH>MEIA ENTRADA</TH>
+            <TH>60+</TH>
+        </tr>
+
+        <tr>
+            <TH>Frozen II</TH>
+            <td>SALA 2</td>
+            <td>Livre</td>
+            <td class="preco">R$ 25,50</td>
+            <td class="preco">R$ 12,75</td>
+            <td class="preco">R$ 12,00</td>
+        </tr>
+
+        <tr>
+            <TH>Avatar: Fire and Ash</TH>
+            <td>SALA 1</td>
+            <td>14 Anos</td>
+            <td class="preco">R$ 32,00</td>
+            <td class="preco">R$ 16,50</td>
+            <td class="preco">R$ 14,00</td>
+        </tr>
+
+        <tr>
+            <th>The Odissey</TH>
+            <td>SALA 3</td>
+            <td>14 Anos</td>
+            <td class="preco">R$ 30,00</td>
+            <td class="preco">R$ 14,50</td>
+            <td class="preco">R$ 12,00</td>
+        </tr>
+
+        <tr>
+            <TH>Ainda Estou Aqui</TH>
+            <td>SALA 4</td>
+            <td>14 Anos</td>
+            <td class="preco">R$ 30,00</td>
+            <td class="preco">R$ 15,00</td>
+            <td class="preco">R$ 13,00</td>
+        </tr>
+    </table>
+     
+         <br><br><br><br><br><form action="/Comprar-ingresso" method="post" class="Coluna-form">
+
+             <label for="Nome">Nome: </label>
+            <input type="text" id="Nome" name="Nome" placeholder="Digite seu Nome Completo" required minlength="3" maxlength="50">
+
+            <label for="CPF">CPF: </label>
+            <input type="text" id="Nome" name="Nome" placeholder="XXX.XXX.XXX-XX" required minlength="3" maxlength="50">
+
+            <label>Selecione a sala: </label>
+                <select name="sala" id="sala" required>
+                    <option value="1">Sala 1</option>
+                    <option value="2">Sala 2</option>
+                    <option value="3">Sala 3</option>
+                    <option value="4">Sala 4</option>
+                </select>
+            
+            <label>Selecione o tipo de ingresso: </label>
+                <select name="ingresso" id="ingresso" required>
+                    <option value="1">Inteira</option>
+                    <option value="2">Meia</option>
+                    <option value="3">+60</option>
+                </select>
+            <button type="Submit" class="btn-enviar">Comprar</button>
+            <button type="reset" class="btn-limpar">Limpar Tudo</button>
+     
+        </div>
+    </main>        
+</body>

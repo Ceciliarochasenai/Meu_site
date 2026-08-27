@@ -7,7 +7,7 @@
 body {
     margin: 0;
     padding: 0;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color: #FFF0F5;
     color: #8E3A59;
 }
@@ -118,3 +118,88 @@ body {
 .Botao:hover{
     background-color: #7d1f48;
 }
+.Area-inscricao{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+.Coluna-form{
+    flex: 1;
+    min-width: 420px;
+    background-color: #FFC0CB;
+    padding: 100px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #CC8899;
+}
+.Coluna-form label{
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #7d1f48;
+}
+.Coluna-form input[type="text"],
+.Coluna-form input[type="password"],
+.Coluna-form input[type="email"],
+.Coluna-form input[type="date"],
+.Coluna-form select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #FFF0F5;
+    border-radius: 5px;
+    border-color: #CC8899;    
+    font-size: 14px;
+}
+.btn-enviar{
+    background-color: #cf5489;
+    color: #FFF0F5;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-enviar:hover{
+    background-color: #8E3A59;
+}
+.btn-limpar{
+    background-color: #cf5489;
+    color: #FFF0F5;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-limpar:hover{
+    background-color: #8E3A59;
+}
+.Data-lancamento{
+    background-color: #8E3A59;
+    color: #FFC0CB;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 9px;
+    font-weight: bold;
+}
+table {
+            width: 70%;
+            border-radius: 10px;
+        }
+
+        th, td {
+            border: 1px solid #7d1f48;
+            padding: 10px;
+            color: #410008;
+        
+        }
+
+        th {
+            background-color: #CC8899;
+            color: #410008;
+        }
+    .preco{
+        background-color: #f09dc1a8;
+    }

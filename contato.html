@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="Cabecalho">    
+        <div class="Logo">🎬 CineSENAI</div>
+        <nav class="Menu">
+            <a class="Em-cartaz" href="index.html">Em Cartaz</a>
+            <a class="Em-breve" href="em_breve.html">Em Breve</a>
+            <a class="Precos" href="garantir_ingresso.html">Garantir Ingresso</a>
+            <a class="Contato" href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main class="Container">
+        <h1 class="Titulo-secao">Cadastro para dicas de filmes</h1>
+        <p class="Subtitulo">Preencha seus dados para realizar sua inscrição no CineSENAI</p>
+
+        <div class="Area-inscricao">
+
+            <form action="/Processar-cadastro" method="post" class="Coluna-form">
+
+                <label for="Nome">Nome: </label>
+                <input type="text" id="Nome" name="Nome" placeholder="Digite seu Nome Completo" required minlength="3" maxlength="50">
+
+                <br><br><label for="Senha">Senha de Acesso: </label>
+                <input type="password" id="Senha" name="Senha" placeholder="Digite sua Senha" required minlength="8" maxlength="15">
+
+                <br><br><label for="Email">E-mail: </label>
+                <input type="email" id="Email" name="Email" placeholder="exemplo@dominio.com" required>
+
+                <br><br><label for="Data-nasc">Data de Nascimento: </label>
+                <input type="date" id="Data-nasc" name="Data-nasc" min="01-01-1900" max="31-12-2026" required>
+
+                <br><br><br><label>Período dos Filmes: </label><br>
+                <input type="radio" id="Turno-manha" name="Turno" value="Manha" required>
+                <label for="Turno-manha">Manhã</label><br>
+
+                <input type="radio" id="Turno-tarde" name="Turno" value="tarde" required>
+                <label for="Turno-tarde">Tarde</label><br>
+
+                <input type="radio" id="Turno-noite" name="Turno" value="tarde" required>
+                <label for="Turno-noite">Noite</label><br><br>
+
+                <label>Filmes de Interesse: </label><br>
+                <input type="checkbox" id="Acao" name="Interesse" value="Acao">
+                <label for="Acao">Filmes de Ação</label><br>
+
+                <input type="checkbox" id="Comedia" name="Interesse" value="Comedia">
+                <label for="Comedia">Filmes de Comédia</label><br>
+
+                <input type="checkbox" id="Terror" name="Interesse" value="Terror">
+                <label for="terror">Filme de Terror</label><br><br>
+
+                <label>Selecione o Cinema: </label>
+                <select name="Unidade" id="Unidade" required>
+                    <option value="" disa selected>Selecione um Cinema</option>
+                    <option value="SP">São Paulo - Capital</option>
+                    <option value="Sebas">Sebastianópolis do Sul</option>
+                    <option value="Votu">Votuporanga</option>
+                    <option value="VG">Valentim Gentil</option>
+                    <option value="Ferpa">Fernandópolis</option>
+                    <option value="SJRP">São José do Rio Preto</option>
+                </select>
+
+                <br><br><input type="checkbox" name="Termos" id="Termos" required>
+                <label for="Termos">Li e Aceito os Termos</label><br><br>
+
+                <button type="Submit" class="btn-enviar">Enviar</button>
+                <button type="reset" class="btn-limpar">Limpar Tudo</button>
+
+            </form>
+
+             <div class="Coluna-midia">
+                <iframe src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1666.8078666462634!2d-50.08525926442755!3d-20.417475287042876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9497e37218568025%3A0x44fadcd9ce2ce272!2sValentim%20Gentil%20Prefeitura%20Municipal!5e0!3m2!1spt-BR!2sbr!4v1787665814775!5m2!1spt-BR!2sbr width="560" height="315" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                
+                
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ogLXA3FDaV8?si=VjAnayrHJC21-rz8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>
